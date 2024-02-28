@@ -8,10 +8,10 @@ Members:
 - Munkh-Erdene Enkhtsetseg
 
 # Project description
-## Project brief
+### Project brief
 This project is the re-imagination of the classic game "Bomberman" with various additions and twist.
 
-## Subtasks included
+### Subtasks included
 * 3D (1)
 * Customizable Controls (0.5)
 * Continuous Movement (0.5)
@@ -19,7 +19,7 @@ This project is the re-imagination of the classic game "Bomberman" with various 
 * Battle Royale (0.5)
 
 # Wiki map
-## Planning references
+### Planning references
 - [Use case diagram](Use-case-diagram)
 - [User stories](User-stories)
 - [Class diagram](Class-diagram)
