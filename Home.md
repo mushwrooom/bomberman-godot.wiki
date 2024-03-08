@@ -18,11 +18,11 @@ This project is the re-imagination of the classic game "Bomberman" with various 
 * Advanced Power-ups (1)
 * Battle Royale (0.5)
 
-### Technologies used
-We are using Godot game engine for handling the 3D physics and rendering.
-#### References
+## Technologies used
+We are using Godot game engine for handling the 3D physics and rendering. Utilizing the C# support from the Godot.
+### References
 - [Version 4.2.1-stable](https://godotengine.org/download/archive/4.2.1-stable/)
-- [Documentation](https://docs.godotengine.org/en/stable/classes/class_engine.html)
+- [Documentation 4.2 branch](https://docs.godotengine.org/en/stable/classes/class_engine.html)
 
 # Wiki map
 ### Planning references
