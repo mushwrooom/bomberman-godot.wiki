@@ -1,0 +1,1 @@
+[Refer to url](https://szofttech.inf.elte.hu/software-technology-2024/group-2/una/uploads/f7b094ec49f697036b0f9b8523c615a7/user_cases_final.pdf)
