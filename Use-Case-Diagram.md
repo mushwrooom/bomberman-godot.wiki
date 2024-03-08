@@ -1,7 +1,7 @@
 ![uml_diagram](uploads/c90c54f9952492aba330fc46196af9f5/uml_diagram.png)
 
 <details><summary>Plant UML source</summary>
-`@startuml
+@startuml
 class GameField {
     - tiles: Tile[] 
     - players: Player[]
@@ -156,5 +156,5 @@ Bomb --> Box : explodes
 Player -- Powerup : pick_up
 Monster --> Timer : uses
 Game -l-> GodotEngine : uses
-@enduml`
+@enduml
 </details>
