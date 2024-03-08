@@ -20,8 +20,9 @@ This project is the re-imagination of the classic game "Bomberman" with various 
 
 ### Technologies used
 We are using Godot game engine for handling the 3D physics and rendering.
-[Version 4.2.1-stable](https://godotengine.org/download/archive/4.2.1-stable/)
-[Documentation](https://docs.godotengine.org/en/stable/classes/class_engine.html)
+#### References
+- [Version 4.2.1-stable](https://godotengine.org/download/archive/4.2.1-stable/)
+- [Documentation](https://docs.godotengine.org/en/stable/classes/class_engine.html)
 
 # Wiki map
 ### Planning references
