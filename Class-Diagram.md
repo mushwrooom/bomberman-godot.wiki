@@ -1,5 +1,5 @@
 # Overview
-![uml_diagram](uploads/0bc15d252feaae7b7eea04545f2988f6/uml_diagram.png)
+![uml_diagram](uploads/f70ee4589debef78a836b172c66593e3/uml_diagram.png)
 
 <details><summary>Plant UML source</summary>
 @startuml
@@ -7,9 +7,12 @@ class GameField {
     - tiles: Tile[] 
     - players: Player[]
     - monsters: Monster[]
+    - boxes: Box[]
+    - timer: Timer
     - createField(): void
     - setupPlayers(): void
     - setupMonsters(): void
+    - shrink(): void
 }
 
 class Tile {
@@ -24,15 +27,11 @@ class Tile {
 enum TileType {
     EMPTY
     WALL
-    PLAYER
-    BOX
-    BOMB
-    MONSTER
-    POWER_UP
 }
 
 class Box {
     - powerup: Powerup
+    - position : Tile
     + getPowerup(): Powerup
     + setPowerup(powerup: Powerup): void
 }
@@ -143,16 +142,15 @@ class InputHandler {}
 
 Game --> GameField
 GameField -- Tile : contains
-Tile -- Box : is_a
-Tile -- Player : is_a
-Tile -- Monster : is_a
-Tile -- Bomb : is_a
-Tile -- Powerup : is_a
+GameField -- Player : contains
+GameField -- Monster : contains
+GameField -- Box : contains
+GameField -- Timer
 Box "0..1" -right-> "1" Powerup : drops
 Player --> "0.." Bomb : places
 Bomb --> Timer : uses
 Bomb --> Monster : explodes
-Bomb --> Player : explodes
+Bomb -r-> Player : explodes
 Bomb --> Box : explodes
 Player -- Powerup : pick_up
 Monster --> Timer : uses
