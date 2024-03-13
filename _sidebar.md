@@ -1,6 +1,6 @@
-[Home](Home)
+# [Home](Home)
 - [Game Description](Game-Description)
-Planning
+# Planning
 - [Class Diagram](Class-Diagram)
 - [Use Case Diagram](Use-Case-Diagram)
 - [User Stories](User-Stories)
