@@ -1,7 +1,9 @@
 # Overview
 ![uml_diagram](uploads/f70ee4589debef78a836b172c66593e3/uml_diagram.png)
 
-<details><summary>Plant UML source</summary>
+# Plant UML source
+
+```
 @startuml
 class GameField {
     - tiles: Tile[] 
@@ -156,4 +158,4 @@ Player -- Powerup : pick_up
 Monster --> Timer : uses
 Game -l-> GodotEngine : uses
 @enduml
-</details>
+```
