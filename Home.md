@@ -11,6 +11,8 @@ Members:
 ### Project brief
 This project is the re-imagination of the classic game "Bomberman" with various additions and twist.
 
+[Game Description](Game-Description)
+
 ### Subtasks included
 * 3D (1)
 * Customizable Controls (0.5)
