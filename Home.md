@@ -28,7 +28,8 @@ We are using Godot game engine for handling the 3D physics and rendering. Utiliz
 
 # Wiki map
 ### Planning references
+- [Requirement Analysis](Planning)
+- [Class diagram](Class-diagram)
 - [Use case diagram](Use-case-diagram)
 - [User stories](User-stories)
-- [Class diagram](Class-diagram)
 - [UI Plan](UI-Plan)
