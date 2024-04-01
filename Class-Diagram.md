@@ -1,11 +1,16 @@
 # Overview
-![uml_diagram](http://www.plantuml.com/plantuml/png/hLPRRzis57xNho3ov2rBiI5lmb0qlZGrQjT6x2OOYiAWfDEO6qKA8kN5C_hVToYHfcGgJGeuG63gNBvpF-GxfMcfgvn7AQTAaJajo24Y-7T5DEEWOhB6dozVYIKMdEwXHFAoFdpvQkcv54hNZ7bzyfn4FXcOeNmwaZJBeKHaysD9QGbKmti6F1ly4fETP9dbAD1LqLXJVInhB-1jIoR-EHA_HpR2vNQlMAg6CjjVZmayQH2P8hSoateY7fc0GtI9qUnWGqMsIINdB0C3yn5vETKi7HcQOb9SZptiQ4jBcg8VNU0JSuVeYko0ovJfVKpk8TMolFOWAstmNqJWw0ajDxr0D57QE48Qn5kQmoBv6_aMhsla41sSmdTocG4UvJxCcMa1tnRx0fgkMEF9bKyAHDTnos3DkIIFe8sS0NKwdZDgr90PAYghsBLdVVCo3gB7WrOS8AhSORXG9lFb-g_wz70pc_beiLEFoV9WBln2_WjbLQ0T452oTBCqXC-53shPI9YW-cMKbtaEhHlciuMnCBtk-ce5w45f0e5MClBaH_3X92Uef--eU4IxJDXg8aJ1PGPX20-KyzxU96OG2nIX2KUeH4hkjPfzOFM2wJjqbjKqyuwWUnYGYkkuS1zvsepbJ7l1C0xVwANaPi_HuizHy_KR-GZxjyveaq8L9DMOStatvd5ZUJzyyoYccHHkNjegrad3CWvvpj7JBijiiK76IaWDOap6xjZjBinI2WPzq4DV94hJbCC9BwsKbZdx3sm6r01JBIlTavQk8isod-lz4amOhzLnesuzi9C-NznFDf-N_ZnUF7poNxF9-xN_kflUVcW-bxERqMGpNCo7hS_5SBM-6SqclXVj1VHYCzhA-heYiQyw_QFb2XfEK2r1d9ciAca3w1kXlkIFYeucYn3BJ3Wvl7JNqwBf_pQyqJmnWTamrD3AL1IL9WTFyDUljwvI412JLO7XKEvSQYx3sDsAAoXtnyrJea4eJTBkcQeexp2PiVc1YemRWMdhwzbysqV9oZXYWl2kUARrmx13bowjImwXdPnjRRpsOr3xPftoKiVKrYuDEeKDQza8MNhu4ZWT6BDSFU9KQFncQfDMUSMHk7CRj_q-8BGe-7xoxHkaUj0q1t7D4TJuKvKdK3fpTZW2DyoI_n4guZLmzOux6zeOj1HKorVvHru5UISvXpFYJSMEYPGbZ3EzFn_ixLOgVJuuTpsS0z52sYaZ1skZErUUx6UyJVM3tL2ZUgDTNTNh2l_DiNxEnlLLJfbGZepllf1gzu7XNVp-viqV5qXxIoxmrxszOfALib1H4mYoQy5VB-ghFQ06BoqZTRI3O9K25Pq87VcMRM-SKCt6sXYDtc4bgfp_3m00)
+![uml_diagram](http://www.plantuml.com/plantuml/png/lLPVRzis47_tfo3ov2rDiI5lGX6q_jFKQ1mRIPe-T8L1YPUOAqKI9EL6C_BTHugYAPjAqc7TyX2Bz-TtlpiUZtoh3LQcAjbWK32iDLhaVq9Xq9itzy11ONPsjdqSS6406I6Hk0i66PfnT2w8CAyGR43LgF7_WyE30KuqCckgaU0GWETOekq0sRyJL5HA0JTMbA4bBhu1kIvik5PhA0ETeHlxy-KhQeMIuHgKjlRDnvUlhRmKN9j6CM--eYON3mvc91w2o2ANe1oo_GbK5603xoamClmbGnj1IQlHO2hfe-a-bO-NwjQAycyxuMF8_mhNOwpDwGI52bqA0gUJRR3eLYBOjDNksAnhJGiz4gHEaGR7jXmRM65ELeLWZ19mF3vI3YKsj1WxcQQ2dquYh_4QArmOK7kOXv6sWnEq0IOAQkeCtLfEGfr6a6lZy5z4O9O9LgjU89nhuuWWZtYEI_391xnk49lhDZWyecC2zbFKQT5T3_NwnrOKt6fDrWdOQ8xHFPYRMZOLT33kEsh6tiqgKqVTEXhxB_gstA9DWEXXaEHXcpYaqJ4BEKZn7LGbBO8xixHOBPtWaunqbzx2qUstqT7cARJz19uiUGlp35rNbmGzANfYq2b6cJy7dnxotFgPAyplRLpAmpx1WsI2G9h2PynORu1Z9AqUvypYv4AmwEBdH70wF5I1sdVAnwBY9hAmt6msEckIYgFBBYveIODXRnAnVvLWRlvX-MRiLw_GHwZFGdVu-kcaeYvSABeBRoTPv14xHrD31G_7eECII3fL8EGrEwPTbHzEGq8L50unGvFmkTzQak427FgmHxx8jS45WmDTKMaZIleNj1NGGuPhKPcUikmxOaB-MUChS6cyw1Dx2dXLefP1EtRcYzlfwjCoVayMdo_ZwcBw_YQkhcRd7_noUV5kF5sD5lDHPxaONT-y6rzCOo_wY-d5PfJjpiPzjSA-tUa_Ls53-uPk6QCtgn2IL0fxyDWKpGDa1n9aGgQuSqpvmPM7jYyz3x3qHwCRpHtfWuWMiojDBwJ33NR38AOpuyQkgLuLLLanAzo42T6zfX2MajNJkpiepD0pHe5n21pjFQj-wwGsbrMPWmhaGfKEIIFB-ZaE5i_3DIVufw5Dm0YEZVWXVkY78Ay4O_0JyMPyGtb1SygegVyzRBfrFJ7FrqAR_obM69l_UJWVBnpF42LUe9t-NYd09BuWzdNIFnvNKea2j1uIKUKC405cSDBzCouhaxwPupZgrSNdz3Me3QYdZ6wfhZ1xnYOm-80vONqsWsPqdPmqWoXy-vhPfRGh_rBDcklSwdKGkuTVAlKpsEcEVdlz-lSZApj3H_OtFBuoH9IGUk1ZM7LZ-EjHSxqdqkIfvQnsSInOfK4F3ens-bOTRfr3jxV0ILMolm40)
 
 # Plant UML source
 
 ```
 @startuml
+
+class Object <<general>>{}
+note top of Object : In Godot, every class\nextends this one
+
 class Map {
+    - currentMap: PackedScene
     - tiles: Tile[] 
     - players: Player[]
     - monsters: Monster[]
@@ -17,7 +22,11 @@ class Map {
     - shrink(): void
 }
 
-class PhysicsBody3D extends GodotEngine{
+class RayCast3D extends Node3D{}
+
+class PackedScene extends Object{}
+
+class PhysicsBody3D extends Node3D{
 + move_and_collide(): KinematicCollision3D
 }
 
@@ -33,18 +42,12 @@ abstract class GameObject extends StaticBody3D{
 {abstract} +destroy(): void
 }
 
-class Tile {
-    - type: TileType
+class Tile extends StaticBody3D {
     - content: GameObject
     + getType(): TileType
     + getContent(): GameObject
     + setType(type: TileType): void
     + setContent(content: GameObject): void
-}
-
-enum TileType {
-    EMPTY
-    WALL
 }
 
 class Box extends GameObject{
@@ -65,12 +68,12 @@ class Bomb extends GameObject{
     + explode(): void
 }
 
-class Wall extends StaticBody3D {
+class Wall extends GameObject{
 + passable: bool
 }
 
 class Player extends CharacterBody3D{
-    - playerId: int
+    - winCount: int
     - bombs: Bomb[]
     - bombLimit: int
     - blastRange: int
@@ -104,40 +107,24 @@ class Monster extends CharacterBody3D{
     + move(): void
 }
 
-class Timer {
+class Timer extends Time{
     - duration: int
     + start(): void
     + stop(): void
 }
 
-class Game {
+class Main extends Node3D {
     - players: Player[]
     - maps: Map
     + startGame(): void
     + endGame(): void
 }
 
-class Input {
-}
-
-class GodotEngine {
-    - scene: Spatial
-    - physics: PhysicsServer
-    - renderer: VisualServer
-    - inputHandler: InputHandler
-    - timer: Timer
-    + createScene(): Spatial
-    + createPhysics(): PhysicsServer
-    + renderScene(): void
-    + handleInput(input: Input): void
-    + startTimer(duration: int): void
-    + stopTimer(): void
-}
-
 abstract class Generic_PowerUp{
 + duration: Int
 + is_cumulative: bool
 {abstract} + applyEffect(player : Player): void
+{abstract} + endEffect(player : Player): void
 }
 
 class Number_PowerUp extends Generic_PowerUp {
@@ -154,20 +141,30 @@ class Roller_PowerUp extends Generic_PowerUp {
 }
 class Invincibility_PowerUp extends Generic_PowerUp {
 + applyEffect(player : Player)
++ endEffect(player : Player)
 }
 class Ghost_PowerUp extends Generic_PowerUp {
 + applyEffect(player : Player)
++ endEffect(player : Player)
 }
 class Obstacle_PowerUp extends Generic_PowerUp {
 + applyEffect(player : Player)
++ endEffect(player : Player)
 }
 
-class Spatial {}
-class PhysicsServer {}
-class VisualServer {}
-class InputHandler {}
+class Node3D extends Object{
++ {abstract} _ready(): void
++ {abstract} _physics_process(double delta): void
+}
 
-Game -- Map
+class Input extends Object{}
+class Time extends Object{}
+class PhysicsServer extends Object{}
+class VisualServer extends Object{}
+class InputHandler extends Object{}
+
+Main -- Map
+Main -- Player
 Map -- Tile : contains
 Map -- Box : contains
 Map -- Timer
@@ -177,6 +174,5 @@ Player -- "0..*" Generic_PowerUp
 Bomb -- Timer : uses
 Generic_PowerUp -- Timer: uses
 Monster -- Timer : uses
-Game -- Player
 @enduml
 ```
