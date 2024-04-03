@@ -1,5 +1,5 @@
 # Overview
-![uml_diagram](http://www.plantuml.com/plantuml/png/lLTVJniv47_Ffx1uIW-exiHRXAAMXDAe_464qWSEHSvw8BvwxPNjpR52_Uuttbtl9BjBnEbwvO7Oy-StCvxnUFQ3yzpwF5M3H77dsDNoBqWyEpv-0WsMg_7uvST06m_CcuoPnoWmOZFDpemm_e316cp1Ilq_DJnxqC8nlvAE6Gs36lWEjOmzGhIQSC4pzZ9W-7V8l5JWHkmMV-uVM4tC52_08lcwNDm_rFJKQETBnaMv8ixIF0UO4_FSaBnCmGPa_2b9-snXWOjY-6x4raQAclW4lZBZa44MAsQ26Xu-IL1YcF8C-JpvpiKy0GtRC0vydaMWAe29oRKVCQdnf295UsjK281dn_Nku0iKu_k77hWwIZUi0oT04WwXkfML-diJLtFGDxoOSEUFfYpcvj88E9fIAa8uK8KJPUeyayp4A2MTDBfYTD7YMKMvHHbhwUU0BAqA9nDtOaH125ti29QQDIou5eiILK08xelKa78laqRhQ4e69YjkUUB1jani6uvrjmPb4kcBKInF0fhxO6CtIf3cI-U3HLQfdV4KgYWQ9KAAWRr4fHziNm0kJT5DMxWCVHZaVMAqXr0AP9Ig-RR88806cB0cpgHIGsPNqTMA7l-HRgSe8qIF1vquy3OsOP1OZ24pVuFDCqG8_KOcY-j0-9fjNCjA8hZRB-D8vZMqxG1UFV8QPeUxuLmww9r3xmXi74Qwx8NlTglOqr3Ftt3z1DLLgcp1SwQCW6u8txXIlGRsMOPylbI8ipH6aKhLhg9I-mOTDEtZPQilpwRa3tg9SRbH6HvsJQATorHw4ko6GvNSxOWijCHej3f9rpdRfaalikfoBZ9h4d1kA41vFcB2v1ZqktQVdqtny88Bn0ZUkq2DOL09EkcbqV4-KU75LZwi8-Ysz9WXQcX38Iqa0M_4fd6vBPOfda3mOjYbOqQTvuc25eyByU-kWONWpLjri5n0vochOwkRqCNLtUdYwpMjfrVVBcbtVlhfbdOtixFFrVRw_EFaT75oTN6oiRqwcTz-d9oVKcNMBzyhfKa5MQU7aeF4laFkksMKbxuMd9BrSXTDYjpo2fmgg9oa6f18CraNzu9BZIFMNEed1TxeyNZhCMNDMvfR2zfZIOqst-ZeSo0ZBsxRqm7LJD5FtZsAREWzn6WIOy6LA5jikeEjk_Ue3ASfXKu96rExV37wBMhdQMqNPcXfb8QPzhYNRf7aQQwGk8vzRlEnPJpBL77w-0Y9hySp5gUzQ9ZaAwzsIbDEB_Dq2JOw5_FPTfgXrxjyGBpweGXzygUXJKELSM_Uv1zx4-IDKGf-8jvChwLEv58gwOl_3akfss7pR6MS_qMsOjV-dyrHFHhH6UO7Xqpp54PixYts7aIYOczz5hLuEzzMKk52B9ALL68Op1Fz2Nn5jw23XS2zVwWP6KUgZ-Jj25gV6HW1TViuioFD9Ln1pn0_qrdkkvyqrDrVuSL1Vmvs3VOreJlfSgvso4GFFdCjL9_Ce7m93Wz3zuthEfMupN1NVGQCoWa9-IwImrJTfM98KLF1es-mWlJUx-_V_x67KcEsXxznriKaMfEvGIM9x5Bmjxro2EfGEvDja6ei8rZkm0rQGWs_PiTdlQts0RJ8KpNu1m00)
+![uml_diagram](http://www.plantuml.com/plantuml/png/lLXVRzis47_tfo3ovAvDiI5lHc6qjjFKQ18RSPe-P850YvUO2qKAuicB4FIxZvH4tqmvGePrwqCitf_V_RdZaUn7Yxp0CbE3L75hsMBz1wJ8Fdnu00q5L-Fnyu-1DWWCJSxCVH0OiRbcPqOOVCTW2qN5QltVDJmXQ64PRgHbHiEW1RvnMgOuSMWjuOBdx7d0tBzZXbA17R5hztDxnrfYhdW5XIClwu_RkvQU6MsnPbpKNyHPcoSFCp5FBUajImhWeXg-6R6jaI8GZKvGPb3KVqs94Vy1iB5f7IEO3uYfGqJuB469OSRp9SVDYAsmaFfX7yK2bdd0QOAPcbBZY4djiXOe6WkZV30y_z2ktds5QdnxTm2kZTWEsoGGO2IySVuyxiBQ9VsALrDkyMJ6GfqkZO2J6PLboTD74AiKD0IPjkOaCpLAIIkDRXXTj92g89VKiTP-3iZIfh8ojHCZAaA8iGaiCrj8k1P9ZIh01_TLQiWuodIdTJ8Z0zCDBtYAK4GczWs77jo2Cgd4QXHQbO1Mw6tqetXflhReBR96xOndq4InKoAa4DXpKFh1tWfmdwRgbirlZ0WZyZur6i6t0XcbPhwkSl2W7iP_4sVQg7bcHz6sYkZ-a6xKPmHnm8Cu3hypTs6GM8WXDtz2KUOEmSyUcIPBJ_YMaxlBHiAxUrZ6ainBQFi1l9Zo5gR7NP-N3dgSzAu09SDawnxujHF2AwuVeDathnjT5d2oKnn6696ed_pNCdrqasleqH8BwOZTAyCZINZAbH7GJT9thjJ14DwotF7vMZd3QsCKgJG3CIZ5U_JTRa0zxvq2ynabmS_vR6r7TGBTM2RQkSmaac0tXxHNkZEN-Q4RZ3QriftgqRcIDzi_oGkJWhL30GhvY0bJkg3Vn0V9VEQJ9pKImtjl7JM4GOmGIKTbQQn4QNJOorJpS8mCszYwnqdS9kIO555pX6aRjLQkU0hUkKFqnTeYJrMimuNuP_kn06_v5JgX4K6N6Mi3RQVXnUBcDFcsfE_PulibhSvFFr_Jwcf-zgLPBiy_JK-JoU9YyhVbOhAw_ZGzFwK6Re_W5pgO-hQj5LMgV_TIrhlJtsli7R7nqT4FJRkzVvjRD7dN-WMNsjq7LsvAA42Zn-CzLzZki2-B0ZIwlWlNeH2KfpXoMCOt5sgZwZ2v_vf4UXWsaKrD0RP6sMFJxersRKX6d2y_qg8yWXPxrEwn7_Mg7uQYB7ZJ37EDRYrjafPPgHnn6oRaNZLvdglgzFuUKcolZYnSH8DXac-ywfMcSbwMsHgAu5mePUmqSrxt-U3m6hZwiFbfQ3FVO1pDg_nZhuAyCah1JyIRwwtKgLnB9R7wzx0zfIERPnjZyN-o5GRvVsoE-j68paDZSCmqpo3C4OT4pHwzw29UxwbCAbo89Dr89ORUFD4V01jw0TfRyDpRkvQHSqV5GDwFu6GMpMSw0EWzSSnioXKSU63CTLvYzxcrzqvQGR65uYMX6sbBhdfaWfKlN0jrI6PG3_hZOpzXmtTRBhVC_Qf-Xepg-vFZsq3sjtgYad0MD1NSumxBIn_z-lxzRqTEQioEt6-uQxj25IQtWqRIWtZ1NuxgArAN6j-ilTJEiWChBTX19BJZj-nmciTg7q4B_xyYVm40)
 
 # Plant UML source
 
@@ -15,13 +15,13 @@ class Map {
     - players: Player[]
     - monsters: Monster[]
     - boxes: Box[]
-    - timer: Timer
     + _ready(): void
+    + _on_timer_timeout(): void
     + getPlayers(): Player[]
-    + createField(map: PackadScene): void
+    + createField(mapPath: String): void
     + setupPlayers(playerCount: int, playerControls: Map<Control,Key>[]): void
     + setupMonsters(monsterCount: int): void
-    - shrink(): void
+    + shrink(): void
 }
 
 class RayCast3D extends Node3D{}
@@ -68,8 +68,10 @@ class Powerup extends GameObject{
 }
 
 class Bomb extends GameObject{
-    - timer: Timer
     - blastRange: int
+    + _on_timer_timeout(): void
+    + setBlastRange(blastRange: int): void
+    + startTicking(time_sec: float): void
     + explode(): void
 }
 
@@ -87,9 +89,11 @@ class Player extends CharacterBody3D,RayCast3D{
     + _physics_process(delta: double)
     + getPlayerID(): int
     + getBombs(): Bomb[]
+    + getBombLimit(): int
     + getPosition(): Tile
     + setControls(control: Map<Control,Key>): void
-    + move(direction: Direction): void
+    + setPlayerID(id: int): void
+    + move(): void
     + placeBomb(): void
     + placeObstacle(): void
     + addPowerup(powerup: Generic_PowerUp): void
@@ -107,19 +111,18 @@ enum Control {
 
 class Monster extends CharacterBody3D{
     - position: Tile
-    - direction: Direction
-    - timer: Timer
+    + _on_timer_timeout(): void
     + move(): void
 }
 
-class Timer extends Time{
-    - duration: int
-    + start(): void
+class Timer extends Node{
+    {abstract} + _on_timer_timeout(): void
+    + start(time_sec: float): void
     + stop(): void
 }
 
 class Main <<Singleton>> extends Node {
-    + currentMap: PackedScene
+    + currentMap: String
     + map: Map
     + monsterCount: int
     + playerCount: int
@@ -177,7 +180,6 @@ class Node3D extends Node{
 }
 
 class Input extends Object{}
-class Time extends Object{}
 class PhysicsServer extends Object{}
 class VisualServer extends Object{}
 class InputHandler extends Object{}
@@ -195,4 +197,5 @@ Bomb -- Timer : uses
 Generic_PowerUp -- Timer: uses
 Monster -- Timer : uses
 @enduml
+
 ```
