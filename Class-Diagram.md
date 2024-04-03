@@ -1,21 +1,23 @@
 # Overview
-![uml_diagram](http://www.plantuml.com/plantuml/png/lLPVRzis47_tfo3ov2rDiI5lGX6q_jFKQ1mRIPe-T8L1YPUOAqKI9EL6C_BTHugYAPjAqc7TyX2Bz-TtlpiUZtoh3LQcAjbWK32iDLhaVq9Xq9itzy11ONPsjdqSS6406I6Hk0i66PfnT2w8CAyGR43LgF7_WyE30KuqCckgaU0GWETOekq0sRyJL5HA0JTMbA4bBhu1kIvik5PhA0ETeHlxy-KhQeMIuHgKjlRDnvUlhRmKN9j6CM--eYON3mvc91w2o2ANe1oo_GbK5603xoamClmbGnj1IQlHO2hfe-a-bO-NwjQAycyxuMF8_mhNOwpDwGI52bqA0gUJRR3eLYBOjDNksAnhJGiz4gHEaGR7jXmRM65ELeLWZ19mF3vI3YKsj1WxcQQ2dquYh_4QArmOK7kOXv6sWnEq0IOAQkeCtLfEGfr6a6lZy5z4O9O9LgjU89nhuuWWZtYEI_391xnk49lhDZWyecC2zbFKQT5T3_NwnrOKt6fDrWdOQ8xHFPYRMZOLT33kEsh6tiqgKqVTEXhxB_gstA9DWEXXaEHXcpYaqJ4BEKZn7LGbBO8xixHOBPtWaunqbzx2qUstqT7cARJz19uiUGlp35rNbmGzANfYq2b6cJy7dnxotFgPAyplRLpAmpx1WsI2G9h2PynORu1Z9AqUvypYv4AmwEBdH70wF5I1sdVAnwBY9hAmt6msEckIYgFBBYveIODXRnAnVvLWRlvX-MRiLw_GHwZFGdVu-kcaeYvSABeBRoTPv14xHrD31G_7eECII3fL8EGrEwPTbHzEGq8L50unGvFmkTzQak427FgmHxx8jS45WmDTKMaZIleNj1NGGuPhKPcUikmxOaB-MUChS6cyw1Dx2dXLefP1EtRcYzlfwjCoVayMdo_ZwcBw_YQkhcRd7_noUV5kF5sD5lDHPxaONT-y6rzCOo_wY-d5PfJjpiPzjSA-tUa_Ls53-uPk6QCtgn2IL0fxyDWKpGDa1n9aGgQuSqpvmPM7jYyz3x3qHwCRpHtfWuWMiojDBwJ33NR38AOpuyQkgLuLLLanAzo42T6zfX2MajNJkpiepD0pHe5n21pjFQj-wwGsbrMPWmhaGfKEIIFB-ZaE5i_3DIVufw5Dm0YEZVWXVkY78Ay4O_0JyMPyGtb1SygegVyzRBfrFJ7FrqAR_obM69l_UJWVBnpF42LUe9t-NYd09BuWzdNIFnvNKea2j1uIKUKC405cSDBzCouhaxwPupZgrSNdz3Me3QYdZ6wfhZ1xnYOm-80vONqsWsPqdPmqWoXy-vhPfRGh_rBDcklSwdKGkuTVAlKpsEcEVdlz-lSZApj3H_OtFBuoH9IGUk1ZM7LZ-EjHSxqdqkIfvQnsSInOfK4F3ens-bOTRfr3jxV0ILMolm40)
+![uml_diagram](http://www.plantuml.com/plantuml/png/lLTVJniv47_VJs7nb3kQwawyhH1gIIX51O88fGySMZdhWVZgjItRcx8NzRkVlMl7sNY1dgvtVMZi-VERdyVZsU6TDbYPkc9PoR3MQBRu4qg33WyVWOF2xEXe_JtZmW0oGYBn40noTCRHgI32l46m0jMWrlyF3ay6ED78BAb6WaFcWM-jbr075iqBBh2qOUQKFp8mWjj06RB_ngYibG9kh3v7LxZy2cHU0WUlDPI1pj6D_RcxHrue6Mv0QMlVBkxklRmIN9jMST6kecOXdXpCiNZQY0ojG3ba-zEAzf46Czcm6MsHoL65vIyvMWbA0cq5sC072eoC-XgBKikEcHvIUMw9Rgae_xeHRX9tZPi9rkPWYaAkBmM1WsbCxHRHOEFlBTfC16DKKy4xHOgMxQCos1Gj-HnHRh8OPTbeMkfZGPhedU8we4gieC2S52qY0NUeJvH3XGqjDnu7qmW-MMA5ImEg1xyRT9sDqGgOAAbfyb1Y4MHk7Fwh2CmomQeO1C8BRHmHr26UuWgwWmMyNf1rjWuEtz4-0RiKJNg3hdW7_T7c3GXkjIRV2kXByX7CJIF1WJeOjuwQIUTcbQcZzex6_XTz0pTl4o4662JdiAzdSune5iuWnJTGjRG8hfNGihXoWiyoqhtgB1pTOHiTRPv3wn_WsPHxc1Vekhmaw4dI4uEjP5IBGVYqkuGUPFtCDUQFqBui7mkU91C4qYDymOmD1jX7qkhnWbcSXH0ikdHDnpibZofG-qRvHDJSH1QMcpsDpjj3sGOPPUUqej5mu12nVfLWhl5YUJZfTc_G9sYEOdMu_EaaeovSIBeBRzjYv14hHrD31G_FOCiba7GgHoXgDapxAjUSHeGgA1rYZgPXsIyjoN093dqq89yjjC4bWnrTMMiZAleN-0pe4SEDgCr0MlgEc91_LlWAt35UzOar1Roka6VWsyx5xFQa-7mLrzFPbykuEp_vS1DtrsUd7xljrVdxoKbnFBiutjhEZkStxoVd9x4M_LVkjMAK_cRZlLhXqEqClQjueKDDjuhHsrq8IMg5E_1O5ErO540sCY5Jt0jCUN-GsVcIelLhKmgMtKFPZkqU-4vyYzcJff-ddUjshI4UxemRkwUwAEkgPbQuylsYzz52M4hMd3myG6b67MCK68V0qRvZzQ9rpDHbNIr01N8-ImbfP5c_nC7YTN3jU_vfQ5DtTzY87-A7VWZoMZ06Fn7lZAyeB-c2CcgQVmyRh-w5cATBeSt_52iqqVyuNAn7GPBvE1iZZYl8qTme-w8jqbQn5memYSD5NoUxkRAGIfIWzOY8Ui404M06HmzCI54kAICZ5ptA7y5qSWNS1N3QktklaDXAJH3t3x0pkA-ps4BZ83j6kiGC1aRaCovha_wH45lce2vE_tDGAr3F6TrINMFsWarWy15pmePiihQzZiUkFOQrlqcxbNRNJTDvEt9OlGvYEvocKl-TSBgztzw-_NtFoexGdlqD0sAEY19IPrqCgsuDVzrhHv14ceo3pceJnuBL6dJMDueylDf_6HEtTy19NR6_0G00)
 
 # Plant UML source
 
 ```
 @startuml
-
 class Object <<general>>{}
 note top of Object : In Godot, every class\nextends this one
 
-class Map {
+class Vector3{}
+
+class Map <<Singleton>>{
     - currentMap: PackedScene
     - tiles: Tile[] 
     - players: Player[]
     - monsters: Monster[]
     - boxes: Box[]
     - timer: Timer
+    + setCurrentMap(PackedScene: map): void
     - createField(): void
     - setupPlayers(): void
     - setupMonsters(): void
@@ -26,7 +28,11 @@ class RayCast3D extends Node3D{}
 
 class PackedScene extends Object{}
 
-class PhysicsBody3D extends Node3D{
+class CollisionObject3D extends Node3D{
++ collision_layer: int
+}
+
+class PhysicsBody3D extends CollisionObject3D{
 + move_and_collide(): KinematicCollision3D
 }
 
@@ -113,7 +119,7 @@ class Timer extends Time{
     + stop(): void
 }
 
-class Main extends Node3D {
+class Main <<Singleton>> extends Node3D {
     - players: Player[]
     - maps: Map
     + startGame(): void
@@ -152,9 +158,18 @@ class Obstacle_PowerUp extends Generic_PowerUp {
 + endEffect(player : Player)
 }
 
-class Node3D extends Object{
+class Node extends Object{
+- name: String
 + {abstract} _ready(): void
 + {abstract} _physics_process(double delta): void
++ add_child(Node): void
++ get_children(): Node[]
++ get_parent(): Node
+}
+
+class Node3D extends Node{
+- position: Vector3
+- scale: Vector3
 }
 
 class Input extends Object{}
