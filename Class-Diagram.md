@@ -1,5 +1,5 @@
 # Overview
-![uml_diagram](http://www.plantuml.com/plantuml/png/lLTVJniv47_VJs7nb3kQwawyhIhKab2A2WqYb3vmA7BM0_7LQrksDsKlwdS_UzVEPDa5UhhUzQ6nvyzlVXwFPuUtrb7Zgb9aXQ3MajdoJoWSUVFc7YGOAWuFDzypgHmGfpHHTyaW9wUId2Yct2i2Qp0rQVp_aF3WG39Bt8fReYHa4VZQUobpuD6Yu9ng7sREvRq0fwGFb17_RqoAoXYGpkjpSa6Bhy3c1KY8MiS5s9nS-P-RMnA5Mj0QZFNspUBcDifB9Qrh5EVD2ZLBzH1WZjJ3LkHu2IOW-vz6j4yikCcMpMY7J4vAgd_9oLfnbcWRe0xUSn1irDLub4gtpEoGAdBhwLQ6owzRuJPnbxIUKEiEfYJb-fDYS335rEuGJJRntj1ceeJWbYlPAlfesJufaisY8PyJBbs6KLQrvOKzKgn6xpvk02hL6XPKiaM3o20SwYENK5B7Ywt7mHJ19ojgQE70TE0V1zraOx86eGhkwZoL68BCNS1_4K5u9jGi1e7eqhf0XBI89xI4zc09hnDaassImtUopy0lLTs_mL2yW_va-mQKz5gNxmIC9NaFxghM4403J5YZPjAwUMNVqKP7v_z3tyGjsY3408FUEVphsHu3pT8PjFe6fj8U8RGINYmkWk2pHheNhKMWEsnZqUOfjEu1danvX7c6RiXB3xsNz9x1JZBAvJ1yhxka7kJzt2MLzz2yh1WB7hHG3Ff7-4A560omJxJNqwNmE4kb1BgqJISwzHvLelQDoucgf4CMdfi_ZSsRG_a6YR8pNd8q73W4rgzH8ZHUgjzCsjqhyX7gGwoEa3_RosW8bv8UmlksY3omSYntNCdq33ekBScW2eHGisNQLONcD6BSG14GSp9DosvfQK4B2EYZ0VbiQHqj13pI5PLrgkH_GSo07GbQgyeDfANhI1dxPuLl81pZHH-iAP1LIIA3s7REPzV7YyyNk9xEldp2tTdn-olSNPwUV6Yt5sVl9iUBezdvqSvsTZI_UZSvEyPQZ5-vbufHnvl5U_N2eTiPUbTueKDDjyJepIw5P9MXBJWMHJCMRK6IJEa-xZdbiZl8TBwaPFFIZ49r-qns8uVd_IYwH-n81pvEtSiEZG6FTYgTttExAAgo4bwuZjsYyyaYL6jH7z_TGU56BMEI6AV0QD-oUjOQy_IfAfTW4hcOenvfuba_ny7ZjN3DQ_vfQDDmSzIf7-97VWZoKWa1Fn7lLAwvBFYI2-xgVm-BL_TCp9ELikv_YfLQw7yS3kjHiTvqd8s9f2NaPEwCVyyUQQVO5mOemz6YgzFjLBdGHXLWxOYfQYc0C12EeWTbR56ik62Z41tbz-1QkG4P0WJjpMrKQEgbBecx1tWqjcyoRA0unew9BQY0WG7vLEhAzVz4m8OvgCFPVmvc3UOfesjkAogUj4467wXaOiWcQvhhU1pQOrh7c_HRxNVjB9qt0uVNsoJsesbV6hyIGRVts-lNl-zvsI7PyxzfFCm9CqhRh8tXrOtXhtlD0DAJzeR1OBMDuy4g2pRh6Y6Fg8xVnPxRMv2iAiNV)
+![uml_diagram](http://www.plantuml.com/plantuml/png/lLTVJniv47_Ffx1uIW-exiHRXAAMXDAe_464qWSEHSvw8BvwxPNjpR52_Uuttbtl9BjBnEbwvO7Oy-StCvxnUFQ3yzpwF5M3H77dsDNoBqWyEpv-0WsMg_7uvST06m_CcuoPnoWmOZFDpemm_e316cp1Ilq_DJnxqC8nlvAE6Gs36lWEjOmzGhIQSC4pzZ9W-7V8l5JWHkmMV-uVM4tC52_08lcwNDm_rFJKQETBnaMv8ixIF0UO4_FSaBnCmGPa_2b9-snXWOjY-6x4raQAclW4lZBZa44MAsQ26Xu-IL1YcF8C-JpvpiKy0GtRC0vydaMWAe29oRKVCQdnf295UsjK281dn_Nku0iKu_k77hWwIZUi0oT04WwXkfML-diJLtFGDxoOSEUFfYpcvj88E9fIAa8uK8KJPUeyayp4A2MTDBfYTD7YMKMvHHbhwUU0BAqA9nDtOaH125ti29QQDIou5eiILK08xelKa78laqRhQ4e69YjkUUB1jani6uvrjmPb4kcBKInF0fhxO6CtIf3cI-U3HLQfdV4KgYWQ9KAAWRr4fHziNm0kJT5DMxWCVHZaVMAqXr0AP9Ig-RR88806cB0cpgHIGsPNqTMA7l-HRgSe8qIF1vquy3OsOP1OZ24pVuFDCqG8_KOcY-j0-9fjNCjA8hZRB-D8vZMqxG1UFV8QPeUxuLmww9r3xmXi74Qwx8NlTglOqr3Ftt3z1DLLgcp1SwQCW6u8txXIlGRsMOPylbI8ipH6aKhLhg9I-mOTDEtZPQilpwRa3tg9SRbH6HvsJQATorHw4ko6GvNSxOWijCHej3f9rpdRfaalikfoBZ9h4d1kA41vFcB2v1ZqktQVdqtny88Bn0ZUkq2DOL09EkcbqV4-KU75LZwi8-Ysz9WXQcX38Iqa0M_4fd6vBPOfda3mOjYbOqQTvuc25eyByU-kWONWpLjri5n0vochOwkRqCNLtUdYwpMjfrVVBcbtVlhfbdOtixFFrVRw_EFaT75oTN6oiRqwcTz-d9oVKcNMBzyhfKa5MQU7aeF4laFkksMKbxuMd9BrSXTDYjpo2fmgg9oa6f18CraNzu9BZIFMNEed1TxeyNZhCMNDMvfR2zfZIOqst-ZeSo0ZBsxRqm7LJD5FtZsAREWzn6WIOy6LA5jikeEjk_Ue3ASfXKu96rExV37wBMhdQMqNPcXfb8QPzhYNRf7aQQwGk8vzRlEnPJpBL77w-0Y9hySp5gUzQ9ZaAwzsIbDEB_Dq2JOw5_FPTfgXrxjyGBpweGXzygUXJKELSM_Uv1zx4-IDKGf-8jvChwLEv58gwOl_3akfss7pR6MS_qMsOjV-dyrHFHhH6UO7Xqpp54PixYts7aIYOczz5hLuEzzMKk52B9ALL68Op1Fz2Nn5jw23XS2zVwWP6KUgZ-Jj25gV6HW1TViuioFD9Ln1pn0_qrdkkvyqrDrVuSL1Vmvs3VOreJlfSgvso4GFFdCjL9_Ce7m93Wz3zuthEfMupN1NVGQCoWa9-IwImrJTfM98KLF1es-mWlJUx-_V_x67KcEsXxznriKaMfEvGIM9x5Bmjxro2EfGEvDja6ei8rZkm0rQGWs_PiTdlQts0RJ8KpNu1m00)
 
 # Plant UML source
 
@@ -10,17 +10,17 @@ note top of Object : In Godot, every class\nextends this one
 
 class Vector3{}
 
-class Map <<Singleton>>{
-    - currentMap: PackedScene
+class Map {
     - tiles: Tile[] 
     - players: Player[]
     - monsters: Monster[]
     - boxes: Box[]
     - timer: Timer
-    + setCurrentMap(PackedScene: map): void
-    - createField(): void
-    - setupPlayers(): void
-    - setupMonsters(): void
+    + _ready(): void
+    + getPlayers(): Player[]
+    + createField(map: PackadScene): void
+    + setupPlayers(playerCount: int, playerControls: Map<Control,Key>[]): void
+    + setupMonsters(monsterCount: int): void
     - shrink(): void
 }
 
@@ -29,23 +29,22 @@ class RayCast3D extends Node3D{}
 class PackedScene extends Object{}
 
 class CollisionObject3D extends Node3D{
-+ collision_layer: int
+    + collision_layer: int
 }
 
 class PhysicsBody3D extends CollisionObject3D{
-+ move_and_collide(): KinematicCollision3D
+    + move_and_collide(): KinematicCollision3D
 }
 
 class CharacterBody3D extends PhysicsBody3D {
-- velocity: Vector3
+    - velocity: Vector3
 }
 
 class StaticBody3D extends PhysicsBody3D {
-- linear_velocity: Vector3
 }
 
 abstract class GameObject extends StaticBody3D{
-{abstract} +destroy(): void
+    {abstract} +destroy(): void
 }
 
 class Tile extends StaticBody3D {
@@ -78,21 +77,21 @@ class Wall extends GameObject{
 + passable: bool
 }
 
-class Player extends CharacterBody3D{
-    - winCount: int
+class Player extends CharacterBody3D,RayCast3D{
+    - playerID: int
     - bombs: Bomb[]
     - bombLimit: int
     - blastRange: int
     - controls: Map<Control, Key>
     - powerUps: Generic_PowerUp[]
+    + _physics_process(delta: double)
+    + getPlayerID(): int
     + getBombs(): Bomb[]
     + getPosition(): Tile
-    + getBombLimit(): int
-    + getBlastRange(): int
+    + setControls(control: Map<Control,Key>): void
     + move(direction: Direction): void
     + placeBomb(): void
     + placeObstacle(): void
-    + customizeControls(layout: Map<Control, Key>): void
     + addPowerup(powerup: Generic_PowerUp): void
     + removePowerup(powerup: Generic_PowerUp): void
 }
@@ -120,8 +119,13 @@ class Timer extends Time{
 }
 
 class Main <<Singleton>> extends Node {
-    - players: Player[]
-    - maps: Map
+    + currentMap: PackedScene
+    + map: Map
+    + monsterCount: int
+    + playerCount: int
+    + playerControls: Map<Control,Key>[playerCount]
+    + scores: int[playerCount][]
+    + _process(delta: float): void
     + startGame(): void
     + endGame(): void
 }
@@ -161,7 +165,7 @@ class Obstacle_PowerUp extends Generic_PowerUp {
 class Node extends Object{
 - name: String
 + {abstract} _ready(): void
-+ {abstract} _physics_process(double delta): void
++ {abstract} _physics_process(delta: double): void
 + add_child(Node): void
 + get_children(): Node[]
 + get_parent(): Node
@@ -183,6 +187,7 @@ Main -- Player
 Map -- Tile : contains
 Map -- Box : contains
 Map -- Timer
+Map -left- Player
 Box "0..1" --> "1" Powerup : drops
 Player -- "0..*" Bomb
 Player -- "0..*" Generic_PowerUp
