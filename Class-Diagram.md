@@ -1,5 +1,5 @@
 # Overview
-![uml_diagram](http://www.plantuml.com/plantuml/png/lLTFJ-Cu5B_dKrYSoiumsXMtQbGDRHcc6g0LPPW3Yo8tVb0lZXtPJfS8pNTVEudxg4CZLcAN0qtUdz_x_-nyCPPgM-OYoGGrXinNVq5coUVF3o11Kp4QFVzAfB90h2g8kWy2GpAJv4mnPJyIs82kIAt_fuGd2v8POjVS42KXQO5ld9RInmwj9LpGWZmdnFqT4Si5c26vTZ-tTwGb5e9Me1rvKJ_SthNqN4bZQyP5_OISbNhoC6Frr98-a5G3PTNWS4WsYhD0L3ArF0TT_rUbZVWFO1kRnZE2-PQPEKGBNpa85gaPi6KH51ll9wgKTaYuT6aA56cr4jvxMdnktvRP6dBu-1sgqUtTAw1je6RGnewmaV1QS_cuTMkRwojQJQYnnrCIodEf61nFiHeBcZq2MsOW8SYqfKQPYHA26wvam-YYXGm5kRIEkFOJVJdHG56r2_gCeejrPNXcnefLVHh1Rgusa5B9qje11ZuFtxc4d5gURRMEfmb6jAQQPXPqP6BNSEZI3GYLSLiDGpCZqD9w6_qeNfgkZFKMIQDsHdDeejWg8L88x3ae_I8V6BX7LNKhx4SdO8GK1xyp9ItuVa5psEYJXkaGkso3x5SmOX_yt6rTGB7WHQ7-1bqM3i5l5fwb2q_uKRoOkKPYSBXFng3CFhJTUTYRhXQcnrrR5T3ZwxLZl-ReYsJagnxubHEoLrG-G3CURrjC1knugpY8C29HlzUlUVR8vSF0ewK6iY6v5uf6al1K2CMWcwIVL8Xz8JYzmidGbN36Lqe9L6isO52CP-pZTXSzx-pvsHGJuJTvlZB3EebkyIBjdEVSec0dZzZnlKisM6wAPZfbnEEZQ6OuBRJAm9W10s7fa31LkiWFe_F21J4uRFq831-2STGG2p92E1sLXJBSSYKzmyyr5ZyS7eCsm7tnnLs3xd4MzKfOd56d5O9cu5ryZJvV6Kip4UjGnlxTU6hmbj-W4_eIP9cJdN3R9NSnlpbDVopmUJh_UOblvwTVh_7jQdRshNbTd9zCJjFn_6ByudK-NbwVJCvFiQFRutTFIsCZjtN3glMFT3VtkCwznixn6fy5_T2u0lfdtrXLTArVK2xT5N3fLeS0g-HejECAsHxqfTOWhUl18LbQxSH3K9xYoE4rlhLWCrLTybilIY-qmrYPJ6amDTOE6-SvckEGaZXhVjj5sGJ9TgZTqppgsv0bLchQjCLi6o8tQLRcfN2CJLYWdVhIeX3LwVqzPBQzJf9m6qNN8XsGh5S3YtnPvYlGmTbGu3Y8KEi-Nnnc0rcVJU-AEFNjHwrwNp-lb13l7FfCRhZC-8eBRgit8FTNDy52zjWyMojZ_oTROUN_n-QmEnNhV8WaHqJI7CAkSKZO-j67NiJhFSLHXJAMPciksC2RH_e3s8QkGNeBddjxrp8AwgWsa7SZE9v6EnmF2Vo8E28cem9U4hIoT4S8OMUoA6tt4stdWsa9UWDwdz0DDoKLFJB1oZSgcNXD9gaFYACZlvd3Srl2n97SM_CzCgmlOevl0jb_8Y0LXNFKR76yvC7ldpxzSU288tBWViEbtHLEgy8aZQJNyOA_7THNh2urlg9xgQrL1rOQC4aajEMtx703YDM-W6HbBfBa7m00)
+![uml_diagram](http://www.plantuml.com/plantuml/png/lLTVJ-Cu47_lfx1uwjukgplnLg5gQSkorGAjACi-S2Xouw7ruTYHxVI8q7xtivDCtJebuYJkUA3np6_-ZyVs5sEfjaKcUgcWnf3PyYz8BJazNO44JSLm-FAh9vK5ObLEr2C21cGgoOLYoduYi05Taah-JmdF5YGpnAwv8Kf2hr5yvwIKFd7Q6i8LpSbBZxY_OsAv03CWj-xd_e4qn5pG4hGZpwkF-uU6dYbfRCMughu2PwcUlPgHUcv87qcYWRAo_s50Deep92gPM9w1hlwhmaRy5TZQfl4CDDymKwVHmbSEWaLY1coHes3j_LWLqWu8bovDI95MA-6zf_bfirgaQyZWqtSeX_SF1vGsWPf-4tjG6u7NcikdhLlRND_GSaoDFPaGBC-rOd0o2TMOq_G9s2852OXfIXqmOoK4Drp9cj7MXXb2N595NFaPV3dJG8DeM-bBWCxNfU6f6IbMTacWtKnj8A6I9PK337mUldC96RKytKgTJ8A1yPfgcbhG-oOYmzYb6n0gvROSO3C7HGlhRNHhGN3LvWZ2TA2DL4b7juCzZQ4jnpNRHtO0iAPc1x1KIeGcGiP10t73-2s47ku1qSrS_Gswo0Vamey9dYPpJ_YHxsoW6k4TEOmn0VEQjltcPc2iLcMxknirdGxRCeSERsyTkyFL1d1OoKxIicMd4qi7ipTKhg3Q4s-SHWRiQ2lOZtH4K3_CRtdwnEMgxxKb1j81UHIAHaXupeLYq4xcJof4Hn0VIUvGT2cWQJ0KRCOaYiPRwnEEeD125Nuw2Qdm0pnRca6LI3Tl0-sIPzm6O3kJk7cwPojQhWjdMgKCfqPURzqaroe5O_eCXAK3mbJX8lyG7nFJYSyZbpOmV0Z6KKCioC1mMY9pPRZbIdg67n6X_7Xcz9i0NuilxflW7cTHj-2yZ7ej5pG5x-8X-cnfB4r5B4CP-tSRMOEt_0OPx4oGHKRsmctcvTNixZpvCG_VazdFwx2wFFzw6rOtqujlzN9-UJO-JqQpgz7ESZPQt9wDByz3HpUdRhkberdOr2rKhNjJjtCVJWOliNUgraPUwD9OR_jNj-em1Bftlx4gRrk_ebowcz-2ovK0g-HmkESAsPxlXTOWhUj1Vufe1yUWFCMHSHbVLa8pbMtoM-z7EzAuhKogD9XArnuxxETe7sDAugnTq2pkRf0CgPWjB4PzvOtx5hF42athjfXkG-GcIOki48wnmG7QgY_DSr6UFpv2QfjR9C5BA3eHotWlEoL2aQ-BR0aQdSK2nq5WhRjySJfhbTNfzAuQ9xxzg5Nlw-UD4kATGv_A3PSfNtB1RVa6pTtLxM4XEsrUh9Mn_vCj7Fd_kJdiJiLQxu_UCP4q0vmrJbDe_UXz5_4wJ_4WGXbBqZKNhE_D1_eAR4tN8Bq5pxr_Q1WvTLIBvFq8JYRH30-7H7Wx71EJKW6x1AqitGC5jLEP5xRrCjj_9or0Rq2_1hhZfg2Y0uDMlb79n25ChpeWZe_zPCRlfeHkcVjLzRGPL1SnnpT8zi-9G0tWh94CUZpowFVFd_yuSiGXENA_UBrtXTCgDxqQwTWLyBUZwehLfiRNT8_QMdNA2WEc5u6s_8QDDu1Ox0j8LcIYzmy0)
 
 # Plant UML source
 
@@ -43,32 +43,29 @@ class CharacterBody3D extends PhysicsBody3D {
     - velocity: Vector3
 }
 
-class StaticBody3D extends PhysicsBody3D {
-}
-
-abstract class GameObject extends StaticBody3D{
-    {abstract} +destroy(): void
-}
+class StaticBody3D extends PhysicsBody3D {}
 
 class Tile extends Area3D {
-    - content: GameObject
-    + getContent(): GameObject
-    + setContent(content: GameObject): void
+    - content: StaticBody3D
+    + getContent(): StaticBody3D
+    + hasContent(): bool
+    + setContent(content: StaticBody3D): void
 }
 
-class Box extends GameObject{
+class Box extends StaticBody3D{
     - powerup: Generic_PowerUp
     + getPowerup(): Generic_PowerUp
     + setPowerup(powerup: Generic_PowerUp): void
     + destroy(): void
 }
 
-class Powerup extends GameObject{
+class Powerup extends StaticBody3D{
     - type: Generic_PowerUp
     + getType(): Generic_PowerUp
+    + setType(type: Generic_PowerUp
 }
 
-class Bomb extends GameObject{
+class Bomb extends StaticBody3D{
     - blastRange: int
     + _on_timer_timeout(): void
     + setBlastRange(blastRange: int): void
@@ -76,7 +73,7 @@ class Bomb extends GameObject{
     + explode(): void
 }
 
-class Wall extends GameObject{
+class Wall extends StaticBody3D{
     + passable: bool
 }
 
