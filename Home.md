@@ -25,7 +25,7 @@ We are using Godot game engine for handling the 3D physics and rendering. Utiliz
 ### References
 - [Version 4.2.1-stable](https://godotengine.org/download/archive/4.2.1-stable/)
     - [.NET version](https://github.com/godotengine/godot-builds/releases/download/4.2.1-stable/Godot_v4.2.1-stable_mono_win64.zip)
-- [Documentation 4.2 branch](https://docs.godotengine.org/en/stable/classes/class_engine.html)
+- [Documentation 4.2 branch](https://docs.godotengine.org/en/4.2/)
 
 # Wiki map
 ### Planning references
