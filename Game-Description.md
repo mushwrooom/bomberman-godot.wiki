@@ -10,7 +10,7 @@ You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
 - [Base Game](#Base Game)
     - [Brief Description](#Brief description of the game)
     - [Players](#Players)
-    - [Bombs](#Bombs)
+    - [Bombs](#bombs)
     - [Boxes](#Boxes)
     - [Monsters](#Monsters)
     - [End of the game](#End of the game)
