@@ -1,11 +1,5 @@
 # Multiplayer Bomberman
 
-During the semester, a competitive multiplayer Bomberman game needs to be implemented. For similar games see the classic Bomberman game (better known in Europe as Dyna Blaster), their modern 3D versions, or any game similar to these. 
-
-You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
-
-![Dyna Blaster (1990)](uploads/03a4984efe9e149f2ea3c88dd10ed8a4/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.001.jpeg) ![Dyna Blaster (2023)](uploads/d3735108135ccf794c15304dc0065429/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.002.png)
-
 ## Navigate
 - [Base Game](#base-game)
     - [Brief Description](#brief-description-of-the-game)
@@ -31,6 +25,11 @@ You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
 
 ## Base Game
 
+During the semester, a competitive multiplayer Bomberman game needs to be implemented. For similar games see the classic Bomberman game (better known in Europe as Dyna Blaster), their modern 3D versions, or any game similar to these. 
+
+You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
+
+![Dyna Blaster (1990)](uploads/03a4984efe9e149f2ea3c88dd10ed8a4/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.001.jpeg) ![Dyna Blaster (2023)](uploads/d3735108135ccf794c15304dc0065429/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.002.png)
 
 ### **Brief description of the game**
 The game is played on a 2-dimensional field, consisting of square-shaped tiles. The game is played by 2 players, each controlling a Bomberman character with the goal of being the last one standing. The game field contains wall elements, boxes, monsters, and the players’ characters. Players can place bombs to blow up boxes, monsters, and players (including themselves). A player loses (and thus their opponent wins) if they explode or are caught by a monster. 
