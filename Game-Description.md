@@ -7,17 +7,24 @@ You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
 ![Dyna Blaster (1990)](uploads/03a4984efe9e149f2ea3c88dd10ed8a4/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.001.jpeg) ![Dyna Blaster (2023)](uploads/d3735108135ccf794c15304dc0065429/Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.002.png)
 
 ## Navigate
-- [Base Game](#Base Game)
-    - [Brief Description](#Brief description of the game)
-    - [Players](#Players)
+- [Base Game](#base-game)
+    - [Brief Description](#brief-description-of-the-game)
+    - [Players](#players)
     - [Bombs](#bombs)
-    - [Boxes](#Boxes)
-    - [Monsters](#Monsters)
-    - [End of the game](#End of the game)
-    - [Starting the game](#Starting the game)
-- [Subtasks](#Subtasks)
-    - [Intelligent Monsters [1 complexity]](#Intelligent Monsters [1 complexity])
-    - [Advanced Power-ups [1 complexity]](#Advanced Power-ups [1 complexity])
+    - [Boxes](#boxes)
+    - [Monsters](#monsters)
+    - [End of the game](##end-of-the-game)
+    - [Starting the game](#starting-the-game)
+- [Subtasks](#subtasks)
+    - [Intelligent Monsters \[1 complexity\]](#intelligent-monsters-1-complexity)
+    - [Advanced Power-ups \[1 complexity\]](#advanced-power-ups-1-complexity)
+    - [Hindering Curses \[0.5 complexity\]](#hindering-curses-05-complexity)
+    - [Three Players \[1 complexity\]](#three-players-1-complexity)
+    - [Level Editor \[1 complexity\]](#level-editor-1-complexity)
+    - [Persistence \[0.5 complexity\]](#persistence-05-complexity)
+    - [Customizable Controls \[0.5 complexity\]](#persistence-05-complexity)
+    - [Continuous Movement \[0.5 complexity\]](#persistence-05-complexity)
+
 ## Base Game
 
 
@@ -44,10 +51,12 @@ If a player explodes or is caught by a monster, the game should continue for a s
 When starting a new game, we should be able to choose from at least 3 pre-made, different maps. On each map, the positions of the walls and boxes can be predefined, but which boxes hide a bonus (and what kind) should be determined dynamically at runtime. The base area of the maps can be rectangular, but other shapes are also possible. 
 
 We should be able to specify how many times a player has to win to win the map. After each game, the current game result should be displayed, as well as how many games each player has won. (A draw counts as a loss for both players.) After the last game, the final result should also be displayed. ![](Aspose.Words.2fefb3ed-4514-41e0-8969-2989b3f00bbb.003.png)
-### **Subtasks** 
+
+## **Subtasks** 
 The complexity of the basic game is **2 units**. (1.5 units for teams of 4, 3 units for teams of 2). Each team needs to select from the following subtasks during the task specification so that the **project complexity reaches 5 units**. Other subtasks can also be implemented based on your own ideas, after consultation with the instructor. 
 
 The complexity value of the functionality actually implemented by the end of the semester serves as the upper limit of the grade for each member of the team. 
+
 #### ***Intelligent Monsters [1 complexity]*** 
 We should encounter different types of monsters on the game fields, which move at different speeds and according to different heuristics. The individual monsters should also appear visually different. At least 4 different monsters need to be implemented: 
 
@@ -55,6 +64,7 @@ We should encounter different types of monsters on the game fields, which move a
 1. A monster similar to the one in the basic task, which can go through walls and boxes. (But not bombs.) If it reaches an obstacle, i.e., a wall or a box, and there is still a non-obstacle square on the field straight ahead (after the obstacles), it should not change direction, but continue in its direction of movement. In this case, if there are several obstacle fields in a row, it should go through them without changing direction. It should move slower than the basic monster. 
 1. A monster similar to the one in the basic task, but when it hits an obstacle and changes direction, it should choose a direction that starts towards the player closest to it based on the shortest path. (If it cannot reach any of the players due to obstacles on the field, it should wander randomly.) It should move faster than the basic monster. 
 1. A monster similar to the previous one, but it should be able to change direction also at a fork in the road. With a certain probability, it should make a wrong decision and choose the wrong path. It should move at the same speed as the basic monster. 
+
 #### ***Advanced Power-ups [1 complexity]*** 
 In addition to the 2 power-ups defined in the basic task, more complex bonuses should also be available at the location of the blown-up boxes: 
 
@@ -72,17 +82,22 @@ In addition to the 2 power-ups defined in the basic task, more complex bonuses s
 - The blast range of the bombs placed by the player should be only 1 field for a certain time. 
 - The player should not be able to place bombs for a while. 
 - The player’s character should immediately place the bombs as soon as they can (they are on a free field and can place a bomb). This disadvantage should also only have an effect for a certain time. 
+
 #### ***Three Players [1 complexity]*** 
 The game should not only be playable by 2, but also by 3 players. When starting a new game, the number of players should be selectable. The game lasts until only one player remains alive in the case of 3 players. (The game result is still a draw if they also die within a short time.) 
+
 #### ***Level Editor [1 complexity]*** 
 The application should include a full-fledged level editor feature, where it is possible to define wall elements and boxes, as well as the starting positions of the players. For monsters, either their starting position or their type and number should be definable - in the latter case, the monsters are dynamically placed on the field when the game starts. The designed levels should be saveble within the program, editable later, and of course, playable. The designed levels should also be exportable to a file and importable on another computer. 
+
 #### ***Persistence [0.5 complexity]*** 
 There should be an option to save a given game state, including the number of games each player has won so far. Later, it should be possible to reload a selected game state and continue the game. It should also be possible to manage multiple saves. 
+
 #### ***Customizable Controls [0.5 complexity]*** 
 There should be an option to customize the key layout assigned to player control. This setting should also be saved, and the last saved setting should be in effect when the application is restarted. 
 #### ***Continuous Movement [0.5 complexity]*** 
-The movement of players and monsters between the fields of the game board should not be jumping, but continuous. Characters can still logically be exclusively on a single field, but their 
-#### movement between fields should require multiple presses (or holding down) of the control buttons. ***2.5D Graphics [0.5 complexity]*** 
+The movement of players and monsters between the fields of the game board should not be jumping, but continuous. Characters can still logically be exclusively on a single field, but their movement between fields should require multiple presses (or holding down) of the control buttons.
+
+#### ***2.5D Graphics [0.5 complexity]*** 
 The basic task requires an overhead graphics implementation, where each object appears within its own field. This subtask requires to implement 2.5-dimensional graphics where objects visually extend beyond their own cell (e.g., a wall covers the foot of the player character on the field above it). 
 #### ***3D Graphics [1 complexity]*** 
 The basic task requires an overhead graphics implementation, where each object appears within its own field. This subtask is to implement a real, rotatable 3-dimensional display. 
