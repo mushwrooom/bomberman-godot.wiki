@@ -17,13 +17,17 @@ You can play the original here: <https://www.retrogames.cz/play_455-DOS.php>
     - [Starting the game](#starting-the-game)
 - [Subtasks](#subtasks)
     - [Intelligent Monsters \[1 complexity\]](#intelligent-monsters-1-complexity)
-    - [Advanced Power-ups \[1 complexity\]](#advanced-power-ups-1-complexity)
+    - [**Advanced Power-ups \[1 complexity\]***](#advanced-power-ups-1-complexity)
     - [Hindering Curses \[0.5 complexity\]](#hindering-curses-05-complexity)
     - [Three Players \[1 complexity\]](#three-players-1-complexity)
     - [Level Editor \[1 complexity\]](#level-editor-1-complexity)
     - [Persistence \[0.5 complexity\]](#persistence-05-complexity)
-    - [Customizable Controls \[0.5 complexity\]](#persistence-05-complexity)
-    - [Continuous Movement \[0.5 complexity\]](#persistence-05-complexity)
+    - [**Customizable Controls \[0.5 complexity\]***](#persistence-05-complexity)
+    - [**Continuous Movement \[0.5 complexity\]***](#persistence-05-complexity)
+    - [2.5D Graphics \[0.5 complexity\]](#25d-graphics-05-complexity)
+    - [**3D Graphics \[1 complexity\]***](#3d-graphics-1-complexity)
+    - [Networking \[1 complexity\]](#networking-1-complexity)
+    - [**Battle Royale \[0.5 complexity\]***](#battle-royale-05-complexity)
 
 ## Base Game
 
@@ -104,5 +108,4 @@ The basic task requires an overhead graphics implementation, where each object a
 #### ***Networking [1 complexity]*** 
 The program should be supplemented with networking functionality, and thus the game should be playable on two computers. If this task is chosen, the implementation of the local multiplayer function is no longer mandatory, it can be completely replaced by the multi-machine mode. 
 #### ***Battle Royale [0.5 complexity]*** 
-At the start of each game, a countdown should start, clearly visible to the players. When the countdown ends, the game area should shrink, e.g., by making the fields on the edge of the map unusable. After this, a new countdown should start, but with a shorter time frame. If a monster or a player is on a field that is thus removed from the game area, they die. 
-5
+At the start of each game, a countdown should start, clearly visible to the players. When the countdown ends, the game area should shrink, e.g., by making the fields on the edge of the map unusable. After this, a new countdown should start, but with a shorter time frame. If a monster or a player is on a field that is thus removed from the game area, they die.
