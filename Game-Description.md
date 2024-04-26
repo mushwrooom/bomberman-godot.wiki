@@ -11,17 +11,17 @@
     - [Starting the game](#starting-the-game)
 - [Subtasks](#subtasks)
     - [Intelligent Monsters \[1 complexity\]](#intelligent-monsters-1-complexity)
-    - [**Advanced Power-ups \[1 complexity\]***](#advanced-power-ups-1-complexity)
+    - [🥵**Advanced Power-ups \[1 complexity\]***](#advanced-power-ups-1-complexity)
     - [Hindering Curses \[0.5 complexity\]](#hindering-curses-05-complexity)
     - [Three Players \[1 complexity\]](#three-players-1-complexity)
     - [Level Editor \[1 complexity\]](#level-editor-1-complexity)
     - [Persistence \[0.5 complexity\]](#persistence-05-complexity)
-    - [**Customizable Controls \[0.5 complexity\]***](#persistence-05-complexity)
-    - [**Continuous Movement \[0.5 complexity\]***](#persistence-05-complexity)
+    - [🥵**Customizable Controls \[0.5 complexity\]***](#persistence-05-complexity)
+    - [🥵**Continuous Movement \[0.5 complexity\]***](#persistence-05-complexity)
     - [2.5D Graphics \[0.5 complexity\]](#25d-graphics-05-complexity)
-    - [**3D Graphics \[1 complexity\]***](#3d-graphics-1-complexity)
+    - [🥵**3D Graphics \[1 complexity\]***](#3d-graphics-1-complexity)
     - [Networking \[1 complexity\]](#networking-1-complexity)
-    - [**Battle Royale \[0.5 complexity\]***](#battle-royale-05-complexity)
+    - [🥵**Battle Royale \[0.5 complexity\]***](#battle-royale-05-complexity)
 
 ## Base Game
 
